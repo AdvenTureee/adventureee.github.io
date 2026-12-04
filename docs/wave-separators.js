@@ -60,13 +60,16 @@ if (waveSeparators.length) {
       const path = separator.querySelector(".section-wave__path");
       if (!path) return null;
 
+      path.style.strokeDasharray = "none";
+      path.style.strokeDashoffset = "0";
+
       const direction = index % 2 === 0 ? 1 : -1;
       const seed = index * 1.93;
 
       return {
         separator,
         path,
-        visible: !("IntersectionObserver" in window),
+        visible: true,
         cfg: {
           k1: 1.25 + (index % 3) * 0.18,
           k2: 2.15 + ((index + 1) % 3) * 0.22,
