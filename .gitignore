@@ -1,0 +1,10 @@
+# Keep source material and original photo metadata out of the public repository.
+/Resume-Gabriel.md
+/FullSizeRender Large.jpeg
+/Gabriel-Mauro-LinkedIn-*_PM.png
+/Red-Hat.svg
+/.taste-skill/
+/.impeccable/
+/PRODUCT.md
+/DESIGN.md
+.DS_Store

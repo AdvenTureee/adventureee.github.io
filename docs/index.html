@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Gabriel Mauro é Software Developer com experiência em desenvolvimento full stack, automação, APIs e e-commerce.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gabriel Mauro — Software Developer">
+  <meta property="og:description" content="Desenvolvimento full stack, automação de processos, integrações de APIs e experiência em e-commerce.">
+  <meta property="og:image" content="assets/images/gabriel.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Gabriel Mauro — Software Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Manrope:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Gabriel Mauro, início">GM</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#competencias">Competências</a>
+        <a href="#moneda">Moneda</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#certificados">Certificados</a>
+      </nav>
+      <nav class="language-switch" aria-label="Idioma">
+        <a href="index.html" lang="pt-BR" aria-current="page">PT</a>
+        <span aria-hidden="true">/</span>
+        <a href="en.html" lang="en">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <img
+          class="hero__portrait"
+          src="assets/images/gabriel.jpg"
+          alt="Retrato de Gabriel Mauro"
+          width="540"
+          height="540"
+          fetchpriority="high"
+          decoding="async">
+        <p class="hero__name">Gabriel Mauro Muruci Gomes da Costa</p>
+        <h1 id="hero-title">Software Developer</h1>
+        <div class="hero__details">
+          <p class="hero__lead">Desenvolvimento full stack, automação de processos e integração de APIs.</p>
+          <div class="hero__meta">
+            <span>São Paulo, SP · Brasil</span>
+            <span>Engenharia de Computação · FAM, 2025</span>
+          </div>
+        </div>
+        <div class="hero__actions">
+          <a class="button" href="mailto:gabrielmmgc.luck@gmail.com">Enviar e-mail</a>
+          <a class="text-link" href="https://www.linkedin.com/in/gabrielmmuruci" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="competencias" aria-labelledby="competencias-title">
+      <div class="section-split content-width">
+        <div class="section-copy">
+          <p class="eyebrow">Competências</p>
+          <h2 id="competencias-title">Desenvolvimento e automação</h2>
+          <p class="section-intro">Ferramentas para construir aplicações web, integrar serviços e reduzir trabalho operacional.</p>
+
+          <div class="skills-list">
+            <article class="skill-entry">
+              <h3>Desenvolvimento</h3>
+              <p>TypeScript, JavaScript, Python, SQL, HTML e CSS.</p>
+            </article>
+            <article class="skill-entry">
+              <h3>Aplicações web</h3>
+              <p>React, Next.js, Node.js, Express, TailwindCSS e Vite.</p>
+            </article>
+            <article class="skill-entry">
+              <h3>APIs e automação</h3>
+              <p>n8n, REST, Asaas, Typebot e APIs de comunicação.</p>
+            </article>
+            <article class="skill-entry">
+              <h3>Dados e entrega</h3>
+              <p>PostgreSQL, Supabase, Vercel, Docker, AWS, Git e Linux.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="section-visual skill-map" role="img" aria-label="Destaque tipográfico das principais competências: TypeScript, React, Next.js, Node.js e n8n">
+          <p class="visual-label">Stack principal</p>
+          <p class="skill-map__main">TypeScript</p>
+          <p class="skill-map__secondary">React <span>/</span> Next.js</p>
+          <p class="skill-map__secondary">Node.js</p>
+          <p class="skill-map__main">n8n</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--project" id="moneda" aria-labelledby="moneda-title">
+      <div class="section-split content-width">
+        <div class="section-copy">
+          <p class="eyebrow">Projeto pessoal · 2025–atual</p>
+          <h2 id="moneda-title">Moneda</h2>
+          <p class="section-intro">Web app de administração financeira pessoal, em desenvolvimento e publicado em moneda.info.</p>
+          <p>Organiza gastos, ganhos, orçamento e ciclo financeiro. Também permite consultar padrões de consumo com recursos de IA.</p>
+          <dl class="project-details">
+            <div>
+              <dt>Tecnologias</dt>
+              <dd>Next.js · Supabase · Groq API</dd>
+            </div>
+            <div>
+              <dt>Entrega</dt>
+              <dd>Vercel · variáveis de ambiente · domínio próprio</dd>
+            </div>
+          </dl>
+          <a class="text-link project-link" href="https://moneda.info/" target="_blank" rel="noopener noreferrer">Abrir o Moneda</a>
+        </div>
+
+        <div class="section-visual cycle-graphic" role="img" aria-label="Ilustração do ciclo financeiro do Moneda: fechamento no dia 10, ciclo até o dia 09, gastos, ganhos, orçamento e insights">
+          <p class="visual-label">Ciclo financeiro</p>
+          <div class="cycle-graphic__ring">
+            <div class="cycle-graphic__point cycle-graphic__point--start">
+              <span>Fechamento</span>
+              <strong>10</strong>
+            </div>
+            <div class="cycle-graphic__center">
+              <span>Fatura</span>
+              <strong>10—09</strong>
+            </div>
+            <div class="cycle-graphic__point cycle-graphic__point--end">
+              <span>Vencimento</span>
+              <strong>09</strong>
+            </div>
+          </div>
+          <div class="cycle-graphic__terms">
+            <span>Gastos</span>
+            <span>Ganhos</span>
+            <span>Orçamento</span>
+            <span>Insights de IA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--fieldcorp" id="fieldcorp" aria-labelledby="fieldcorp-title">
+      <div class="section-split content-width">
+        <div class="section-copy">
+          <p class="eyebrow">Fieldcorp · fev/2025–mai/2026</p>
+          <h2 id="fieldcorp-title">Desenvolvimento de software e automação</h2>
+          <p class="section-intro">Atuação full stack na Central de Automação, um ERP modular para logística e transporte.</p>
+          <p>Desenvolvi interfaces em React e TypeScript, serviços em Node.js e Express, fluxos em n8n e integrações com APIs de cobrança do Asaas e APIs de comunicação.</p>
+          <p>As automações reduziram em <strong>60%</strong> o tempo de processamento de pagamentos e provisionamento, e eliminaram <strong>70%</strong> do trabalho manual em frotas, RH e comunicação.</p>
+        </div>
+
+        <div class="section-visual lead-flow">
+          <p class="visual-label">Prospecção de empresas</p>
+          <ol class="lead-flow__steps" aria-label="Fluxo do buscador de leads">
+            <li><span>01</span><strong>Filtros inteligentes</strong></li>
+            <li><span>02</span><strong>Leads empresariais</strong></li>
+            <li><span>03</span><strong>Contato automático</strong></li>
+            <li><span>04</span><strong>Tags para segmentação</strong></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--timeline" id="trajetoria" aria-labelledby="trajetoria-title">
+      <div class="timeline-wrap content-width">
+        <header class="timeline-heading">
+          <p class="eyebrow">Experiência profissional</p>
+          <h2 id="trajetoria-title">Trajetória</h2>
+          <p class="section-intro">Linha do tempo pessoal e profissional.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--birth">
+            <time class="timeline__date" datetime="2001">2001</time>
+            <h3>Nascimento</h3>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2018-07">jul/2018</time>–<time datetime="2025-08">ago/2025</time></p>
+            <h3>MCOSTA · Coordenador de Vendas</h3>
+            <p>Gestão do e-commerce, atendimento e negociação com clientes, emissão de notas fiscais e contas a pagar.</p>
+          </li>
+          <li class="timeline__item timeline__item--parallel">
+            <p class="timeline__date"><time datetime="2021-10">out/2021</time>–<time datetime="2022-04">abr/2022</time></p>
+            <p class="timeline__note">Em paralelo à MCOSTA</p>
+            <h3>Moema Store · Loja virtual e Mercado Livre</h3>
+            <p>Controle de estoque, preços e pedidos pelo Bling ERP; gestão de anúncios e envio de produtos.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2025-02">fev/2025</time>–<time datetime="2026-05">mai/2026</time></p>
+            <h3>Fieldcorp · Desenvolvimento de software e automação</h3>
+            <p>Central de Automação, integrações de APIs e fluxos n8n para operações de logística e transporte.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2026-10">out/2026</time>–atual</p>
+            <h3>MCOSTA · Supervisor de Vendas</h3>
+            <p>Operação de e-commerce e marketplaces, anúncios no Mercado Livre e campanhas no Meta Ads.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--credentials" id="certificados" aria-labelledby="certificados-title">
+      <div class="content-width">
+        <header class="credentials-heading">
+          <p class="eyebrow">Formação e certificados</p>
+          <h2 id="certificados-title">Estudo contínuo</h2>
+          <p class="section-intro">Engenharia de Computação e formação complementar em cloud, Linux, segurança, IoT e inglês.</p>
+        </header>
+
+        <div class="education-list">
+          <article class="education-entry">
+            <p class="education-entry__date">2020–2025</p>
+            <h3>Bacharelado em Engenharia de Computação</h3>
+            <p>FAM · Faculdade das Américas</p>
+          </article>
+          <article class="education-entry">
+            <p class="education-entry__date">2018–2019</p>
+            <h3>Qualifica · Administração de Empresas</h3>
+            <p>Universidade São Judas</p>
+          </article>
+        </div>
+
+        <ul class="certificate-list" aria-label="Certificados e instituições">
+          <li class="certificate-entry">
+            <img class="certificate-logo" src="assets/certificates/aws.svg" alt="" width="72" height="44" loading="lazy">
+            <div><h3>AWS Academy Cloud Foundations</h3><p>AWS Academy · abr/2024</p></div>
+          </li>
+          <li class="certificate-entry">
+            <img class="certificate-logo" src="assets/certificates/redhat.svg" alt="" width="64" height="48" loading="lazy">
+            <div><h3>System Administration 9.0</h3><p>Red Hat · abr/2024</p></div>
+          </li>
+          <li class="certificate-entry">
+            <img class="certificate-logo" src="assets/certificates/cisco.svg" alt="" width="64" height="40" loading="lazy">
+            <div><h3>Introduction to Cybersecurity</h3><p>Cisco · set/2023</p></div>
+          </li>
+          <li class="certificate-entry">
+            <img class="certificate-logo" src="assets/certificates/cisco.svg" alt="" width="64" height="40" loading="lazy">
+            <div><h3>Get Connected</h3><p>Cisco Networking Academy · set/2023</p></div>
+          </li>
+          <li class="certificate-entry">
+            <img class="certificate-logo" src="assets/certificates/cisco.svg" alt="" width="64" height="40" loading="lazy">
+            <div><h3>Introduction to IoT</h3><p>Cisco Networking Academy · abr/2023</p></div>
+          </li>
+          <li class="certificate-entry certificate-entry--english">
+            <img class="certificate-logo certificate-logo--flag" src="assets/certificates/uk-flag.jpg" alt="Bandeira do Reino Unido" width="72" height="36" loading="lazy">
+            <div><h3>EF SET · Inglês B1</h3><p>EF SET · dez/2025</p></div>
+          </li>
+        </ul>
+        <p class="language-note">Idiomas: Português nativo · Inglês B1 (intermediário)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="site-footer__inner content-width">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2>Vamos conversar?</h2>
+      </div>
+      <a class="button" href="mailto:gabrielmmgc.luck@gmail.com">Enviar e-mail</a>
+      <div class="site-footer__meta">
+        <span>© 2026 Gabriel Mauro</span>
+        <a class="text-link" href="https://www.linkedin.com/in/gabrielmmuruci" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="footer-languages"><a href="index.html" lang="pt-BR" aria-current="page">PT</a> / <a href="en.html" lang="en">EN</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="timeline.js" defer></script>
+</body>
+</html>
