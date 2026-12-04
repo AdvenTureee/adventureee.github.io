@@ -266,6 +266,41 @@ ul {
   padding-block: clamp(64px, 7vw, 104px);
 }
 
+.section-wave {
+  display: grid;
+  width: var(--page-width);
+  height: clamp(20px, 2.4vw, 30px);
+  place-items: center;
+  margin-inline: auto;
+  overflow: hidden;
+  color: var(--white);
+}
+
+.section-wave__art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.section-wave__path {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 0;
+}
+
+.section-wave.is-drawing .section-wave__path {
+  animation: wave-draw 760ms cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@keyframes wave-draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
 .section-split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -838,6 +873,10 @@ ul {
     padding-block: 56px;
   }
 
+  .section-wave {
+    height: 18px;
+  }
+
   .section-split {
     gap: 20px;
   }
@@ -1028,5 +1067,10 @@ ul {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
+  }
+
+  .section-wave__path {
+    animation: none !important;
+    stroke-dashoffset: 0;
   }
 }
